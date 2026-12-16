@@ -1,4 +1,4 @@
 {
-  "relay": "",
-  "notice": "Vermittler noch nicht veröffentlicht – Code-Beitritt vorerst nur im LAN."
+  "relay": "wss://glastower-relay.glastower-relay.workers.dev",
+  "notice": ""
 }
